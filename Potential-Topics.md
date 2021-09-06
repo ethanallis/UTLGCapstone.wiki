@@ -1,10 +1,10 @@
 # Project 1
 
-- X
+X
 
 ## Relevance
 
-- X
+X
 
 ## Implementation
 
@@ -12,11 +12,11 @@
 
 # Project 2
 
-- X
+X
 
 ## Relevance
 
-- X
+X
 
 ## Implementation 
 
