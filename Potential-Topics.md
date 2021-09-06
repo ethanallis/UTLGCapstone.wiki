@@ -1,23 +1,23 @@
 # Project 1
 
--X
+- X
 
 ## Relevance
 
--X
+- X
 
 ## Implementation
 
--X
+- X
 
 # Project 2
 
--X
+- X
 
 ## Relevance
 
--X
+- X
 
 ## Implementation 
 
--X
+- X
