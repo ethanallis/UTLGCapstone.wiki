@@ -1,14 +1,24 @@
-# Project 1
+# Unix Test Lab Guide
 
-X
+This project will see me examine two to three unique Unix based operating systems with the intention of creating a test lab guide to be utilized by the college or other students. The project will include a shared LAN where the chosen operating systems will exist, this will simulate a real network and make the lab guide applicable to the real world.
 
 ## Relevance
 
-X
+Configuring operating systems has always been a therapeutic activity for me, something I enjoy doing often. If I can help other people configure the covered operating systems while providing a valuable centralized hub for all information relating to them, I would be content.
 
 ## Implementation
 
-- X
+- The project will likely include three operating systems at the current moment. Top contenders are Centos 8,  FreeBSD or NetBSD, Solaris and potentially something like Arch Linux, time permitting.
+
+- The operating systems will be hosted as virtual machines using VMware and virtual switches to create the LAN they will exist on for testing and documentation.
+
+- A large amount of the project will consist of combing through technical documentation and researching specific configurations and relevant security controls on the operating systems.
+
+- The other large chunk of time will be spent on implementation of researched materials and documenting those results here in GitHub.
+
+- Additional documentation on automation of repetitive processes could be useful in the documentation.
+
+- Additional documentation for troubleshooting common issues would be one of the final steps in the project.
 
 # Comprehensive Guide for Best Security Practices in Network Design
 
