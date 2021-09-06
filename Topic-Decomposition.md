@@ -6,7 +6,7 @@ This was created with MindMup for Google Drive and full map can be found: [here]
 
 Unix Test Lab Guide
 *Network Configuration
-* * IP Configuration
+ * IP Configuration
 Network Ops
 Firewall
 Network Services
