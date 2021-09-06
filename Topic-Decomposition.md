@@ -5,30 +5,30 @@ This was created with MindMup for Google Drive and full map can be found: [here]
 # Notes From MindMup
 
 Unix Test Lab Guide
-*Network Configuration
- *IP Configuration
- *Network Ops
- *Firewall
- *Network Services
-*Documentation
- *Automation
- *Troubleshooting
- *Technical Specification
- *Network Map
-*Security Controls
- *Specific Services
-  *Network Based Security Controls
-  *Client Based Security Controls
-  *Server Based Security Controls
-  *Potential Logging
-*Unix Operating Systsms
- *Solaris
- *FreeBSD
- *OpenBSD
- *Centos 8
- *Arch Linux
-*Virtualization
- *WMware Workstation
- *Virtual Switching
- *Virtual VLANs
+* Network Configuration
+  * IP Configuration
+  * Network Ops
+  * Firewall
+  * Network Services
+* Documentation
+  * Automation
+  * Troubleshooting
+  * Technical Specification
+  * Network Map
+* Security Controls
+  * Specific Services
+    * Network Based Security Controls
+    * Client Based Security Controls
+    * Server Based Security Controls
+    * Potential Logging
+* Unix Operating Systsms
+  * Solaris
+  * FreeBSD
+  * OpenBSD
+  * Centos 8
+  * Arch Linux
+* Virtualization
+  * WMware Workstation
+  * Virtual Switching
+ * Virtual VLANs
 
