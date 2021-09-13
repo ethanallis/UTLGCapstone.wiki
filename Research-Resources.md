@@ -2,11 +2,11 @@
 | --- | -------- |
 |  1  | Smyth, Neil. CentOS 8 Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2020. EBSCOhost, https://learning.oreilly.com/library/view/centos-8-essentials/9781800561830/
 |  2  | Resman, Mitja. CentOS High Availability. [Electronic Resource]. 1st edition, Packt Publishing, 2015. EBSCOhost, https://learning.oreilly.com/library/view/centos-high-availability/9781785282485/?ar=
-|  3  | 
-|  4  | 
-|  5  |
-|  6  |
-|  7  |
-|  8  |
-|  9  |
-|  10 |
+|  3  | Lucas, Michael. Absolute FreeBSD : The Complete Guide to FreeBSD, No Starch Press, Incorporated, 2007. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=3017627.
+|  4  | Borges, Alexandre, and Reshma Lodaya. Oracle Solaris 11 Advanced Administration Cookbook : Over 50 Advanced Recipes to Help You Configure and Administer Oracle Solaris Systems. Packt Publishing, 2014. EBSCOhost, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1815439
+|  5  | Upreti, Vijay. Oracle Solaris and Veritas Cluster: An Easy-Build Guide. [Electronic Resource]. 1st edition, Apress, 2016. EBSCOhost, https://learning.oreilly.com/library/view/oracle-solaris-and/9781484218334/?ar=
+|  6  | Devolder, Ike. Arch Linux Environment Setup How-To, Packt Publishing, Limited, 2012. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1085218.
+|  7  | Gregg, Michael. The Network Security Test Lab : A Step-by-Step Guide. John Wiley & Sons, Inc., 2015. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b1431850&site=eds-live&scope=site.
+|  8  | Meghanathan, Natarajan. A Tutorial on Network Security: Attacks and Controls. 2014. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=edsarx&AN=edsarx.1412.6017&site=eds-live&scope=site.
+|  9  | Negus, Chris, and François Caen. BSD UNIX Toolbox. [Electronic Resource] : 1000+ Commands for FreeBSD, OpenBSD, and NetBSD Power Users. Wiley Pub., 2008. EBSCOhost, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=343717
+|  10 | Neumann, Jason C. The Book of GNS3 : Build Virtual Network Labs Using Cisco, Juniper, and More. No Starch Press, 2015. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b1509130&site=eds-live&scope=site.
