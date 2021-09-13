@@ -10,3 +10,7 @@ Placeholder Text
 
 * [[Potential Topics]]
 * [[Topic Decomposition]]
+
+## Resources
+
+* [[Research Resources]]
