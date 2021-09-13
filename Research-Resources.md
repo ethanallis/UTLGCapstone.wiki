@@ -1,7 +1,6 @@
 |  #  | Citation |
 | --- | -------- |
-|  1  | Smyth, Neil. CentOS 8 Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2020. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b2015962&site=eds-live&scope=site.
-|  2  |
+|  1  | Smyth, Neil. CentOS 8 Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2020. EBSCOhost, https://learning.oreilly.com/library/view/centos-8-essentials/9781800561830/
 |  3  |
 |  4  |
 |  5  |
