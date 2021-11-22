@@ -5,7 +5,7 @@ The world of Unix based operating systems can not only be expansive, but also da
 
 ## Problem/Research Statement
 
-On the internet today there exists no shortage of helpful guides to assist in configuring specific services in a network environment. However there is a noticeable lack of guides that cover the setup and configuration of an entire network's worth of systems and the services that accompany them. This set of guides will accomplish just that, in a helpful and concise manner. The guide is takes inspiration from http://www.tldp.org/[The Linux Documentation Project]  and the https://social.technet.microsoft.com/wiki/contents/articles/1262.test-lab-guides.aspx[Microsoft Test Lab Guides], and is intended be used in a similar manner.
+On the internet today there exists no shortage of helpful guides to assist in configuring specific services in a network environment. However there is a noticeable lack of guides that cover the setup and configuration of an entire network's worth of systems and the services that accompany them. This set of guides will accomplish just that, in a helpful and concise manner. The guide is takes inspiration from [The Linux Documentation Project](http://www.tldp.org/) and the [Microsoft Test Lab Guides](https://social.technet.microsoft.com/wiki/contents/articles/1262.test-lab-guides.aspx), and is intended be used in a similar manner.
 
 ## Purpose Statement
 
