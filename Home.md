@@ -14,6 +14,7 @@ The project is intended to create a series of documentation that details how to 
 
 ### Directories
 
+* [[Background & History]]
 * [[Potential Topics]]
 * [[Topic Decomposition]]
 
