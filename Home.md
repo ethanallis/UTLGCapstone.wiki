@@ -18,6 +18,7 @@ The project is intended to create a series of documentation that details how to 
 * [[Dependencies]] 
 * [[Potential Topics]]
 * [[Topic Decomposition]]
+* [[Reflections]]
 
 ### Resources
 
