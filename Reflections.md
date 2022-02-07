@@ -1,8 +1,8 @@
 # This document contains a persistent list of reflections on Capstone progress as the semester continues.
-## 1/30/2022
+## 01/30/2022
 
 This week was mostly housekeeping stuff. Finalizing client expectations and setting up infrastructure so that work can continue in the near future. My original plans for Sprint One have been changed, or at least pushed back. In preparation for the client getting other students to add security services to the guides I have already completed, he requested that I look over my existing guides and finalize the edits for deployment to the main project GitHub. This was intended to be done during Spring Three of Four, so it messes with the time table a little bit. Regardless, I will continue to adhere to the requests of the client and prepare the guides to be finalized. Additionally, the client also requested that I look over the Centos 7 guide that was completed before I began work on the project, which may take up the rest of the time in this first sprint.
 
-## 2/06/2022
+## 02/06/2022
 
 This week, the client and I established a future goal for the next sprint. Instead of Fedora, I will be building a new guide for OpenBSD as per his instruction. Though I already bad the beginnings of a Fedora guide in the works, I think an OpenBSD guide will prove more interesting. It is also a better fit, considering there are guides on two Fedora based operating systems already. Since the meeting with the professor I have almost completed my testing for Cento7 and I expect the changes to the existing guide to be minimal. After I complete this step, the only things left will be to prepare a ModSecurity and Nginx guide for Ubuntu 20.04 LTS, and then ship those existing guides to the production GitHub repository.
