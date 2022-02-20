@@ -4,9 +4,16 @@
 
 ### Deliverable Statement:
 
+The purpose of Sprint Two is to complete two additional Unix Test Lab Guides on Fedora and OpenBSD respectively. WIth an additional team member being added to the project, I will continue to build the Fedora guide, which I already had some progress on before putting it on hold for changes in the last sprint put in place by the client. This Test Lab Guide on Fedora will follow the standard network structure as previous guides and will eventually include a security service section as well. The covered security service will likely be the Intrusion Detection System “Wazuh”, which I will have to conduct additional research on before implementation. The timeline of the security service implementation may push it back to the next sprint, but it will remain an objective for this sprint nonetheless.
  
 ### Objectives:
-* 
+* Document the network design and make infographic
+* Deploy remainder of Fedora VMs to VMware Workstation
+* Configure remaining Fedora VMs to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines
+* Document the complete configuration process of the Test Lab Guide setup in AsciiDoc format
+* TIME PERMITTING: Research Wazuh Intrusion Detection System
+* TIME PERMITTING: Deploy Wazuh Intrusion Detection on the Application Server machine
+* TIME PERMITTING: Document the complete configuration process of the Wazuh security service setup on AsciiDoc format
 
 ***
 
