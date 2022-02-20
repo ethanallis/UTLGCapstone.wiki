@@ -1,4 +1,6 @@
 # This document contains a persistent list of reflections on Capstone progress as the semester continues.
+
+# Ethan's Reflections
 ## 01/30/2022
 
 This week was mostly housekeeping stuff. Finalizing client expectations and setting up infrastructure so that work can continue in the near future. My original plans for Sprint One have been changed, or at least pushed back. In preparation for the client getting other students to add security services to the guides I have already completed, he requested that I look over my existing guides and finalize the edits for deployment to the main project GitHub. This was intended to be done during Spring Three of Four, so it messes with the time table a little bit. Regardless, I will continue to adhere to the requests of the client and prepare the guides to be finalized. Additionally, the client also requested that I look over the Centos 7 guide that was completed before I began work on the project, which may take up the rest of the time in this first sprint.
@@ -10,3 +12,7 @@ This week, the client and I established a future goal for the next sprint. Inste
 ## 02/13/2022
 
 This week was a major work sprint. I finished my testing for the existing Centos 7 guide pretty early into the week and then moved on to improving the Ubuntu 20.04 LTS guide and refining it. I also did this for the other Rocky Linux 8 guide as well. The major time consumer was re-establishing a base guide platform for Ubuntu. I had previously deleted some machines used in the lab guides to save space on my computer, so I had a bit of time taken up by getting the network back to working order. This went fairly quickly though because I had excellent documentation to help me do it. After that, I set up my ModSecurity and Nginx documentation page as well as Apache. These took up the remainder of my working time and I ran into significant problems with package dependencies. I eventually managed to fix these issues and complete all objectives I had for this sprint. Lastly I will report to Duane, letting him know that he can publish my guides on the main public GitHub repository, so his students can start adding additional security services too.
+
+
+***
+# Liam's Reflections
