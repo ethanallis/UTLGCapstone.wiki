@@ -19,3 +19,6 @@ This week was more light for workload, and more focused on reorganization and ge
 
 ***
 # Liam's Reflections
+## 02/20/2022
+
+This week I met with Duane and Ethan on Wednesday where Duane asked me to work with Ethan on the Unix Test Lab Guide Project. I am more than happy to collaborate with Ethan on this project as it's similar to the one I was previously working on and is also going to help with setting up the infrastructure for future labs to be done on. Since Wednesday I've been doing more research into OpenBSD and how to set it up. Ethan and I have been communicating over Discord and discussing the project and any questions either of us have. I look forward to working with Ethan on this project and working through any challenges we may come across. 
