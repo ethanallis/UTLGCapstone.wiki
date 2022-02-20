@@ -12,7 +12,7 @@ The purpose of Sprint Two is to complete two additional Unix Test Lab Guides on 
 * Configure remaining Fedora VMs to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines
 * Document the complete configuration process of the Test Lab Guide setup in AsciiDoc format
 * TIME PERMITTING: Research Wazuh Intrusion Detection System
-* TIME PERMITTING: Deploy Wazuh Intrusion Detection on the Application Server machine
+* TIME PERMITTING: Deploy Wazuh Intrusion Detection System on the Application Server machine
 * TIME PERMITTING: Document the complete configuration process of the Wazuh security service setup on AsciiDoc format
 
 ***
