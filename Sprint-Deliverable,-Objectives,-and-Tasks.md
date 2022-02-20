@@ -4,7 +4,7 @@
 
 ### Deliverable Statement:
 
-The purpose of Sprint Two is to complete two additional Unix Test Lab Guides on Fedora and OpenBSD respectively. WIth an additional team member being added to the project, I will continue to build the Fedora guide, which I already had some progress on before putting it on hold for changes in the last sprint put in place by the client. This Test Lab Guide on Fedora will follow the standard network structure as previous guides and will eventually include a security service section as well. The covered security service will likely be the Intrusion Detection System “Wazuh”, which I will have to conduct additional research on before implementation. The timeline of the security service implementation may push it back to the next sprint, but it will remain an objective for this sprint nonetheless.
+The purpose of Sprint Two is to complete two additional Unix Test Lab Guides on Fedora and OpenBSD respectively. With an additional team member being added to the project, I will continue to build the Fedora guide, which I already had some progress on before putting it on hold for changes in the last sprint put in place by the client. This Test Lab Guide on Fedora will follow the standard network structure as previous guides and will eventually include a security service section as well. The covered security service will likely be the Intrusion Detection System “Wazuh”, which I will have to conduct additional research on before implementation. The timeline of the security service implementation may push it back to the next sprint, but it will remain an objective for this sprint nonetheless.
  
 ### Objectives:
 * Document the network design and make infographic
@@ -19,7 +19,13 @@ The purpose of Sprint Two is to complete two additional Unix Test Lab Guides on 
 
 ## Liam
 
-### Deliverable Statemnt:
- 
+### Deliverable Statement:
+
+During Sprint Period 2 I plan to complete a Unix Test Lab Guide on OpenBSD. This Test Lab Guide will follow the same network structure and setup as the previous guides setup so far being RockyLinux and Ubuntu. The security service for OpenBSD is still pending on what it will be but it's likely that it'll be done next sprint. I also plan on doing research into OpenBSD on how to setup a Firewall, Domain Controller, Application Server, and Client machines on them. 
+
 ### Objectives:
-* 
+* Document the network design used for OpenBSD and make a network map.
+* Setup the OpenBSD VMs on VMware Workstation. 
+* Configure the OpenBSD VMs to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines.
+* Complete the configuration documentation in AsciiDoc format. 
+* Research in how to setup OpenBSD to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines.
