@@ -17,6 +17,10 @@ This week was a major work sprint. I finished my testing for the existing Centos
 
 This week was more light for workload, and more focused on reorganization and getting proper direction from the client. Halfway through the week the client, Duane, met with me and announced that a new team member would be added to my project. This new team member would be Liam, who was also working with Duane for previous parts of his Capstone project and whose documentation you can find accompanying mine in many parts of the project. Apparently we were working on somewhat similar projects for Duane and he felt it best if we work together, which I am totally on board for. More help for the Unix Test Lab Guide Project is always welcome. We also exchanged ideas with the client and hashed out an effective plan for this sprint. With double the people we can cover double the material. Liam will be developing the new OpenBSD guide for the newest release, while I have been given the task to resume work on the Fedora guide I had made some progress on last sprint. Overall I think we make an effective team.
 
+## 02/27/2022
+
+This week I was tackling a lot of the work needed to complete the Fedora Test Lab Guide. I completed deployment of all remaining VMs to VMWare Workstation and also completed configuration of DNS and DHCP services to the Domain Controller machine. Completion of the GUI client machine & application server hosting Apache are well underway and may actually be completed ahead of time. This is no doubt due to the progress I had already made on the Fedora guide last sprint before temporarily putting it on hold for other objectives. Additionally, thanks to that significant progress I have been able to start my research on the security service I am intending to implement for next sprint called Wazuh. The client also noted that there is a student I could potentially reach out to for help regarding Wazuh. Other than the items listed, progress remains smooth on all fronts.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
