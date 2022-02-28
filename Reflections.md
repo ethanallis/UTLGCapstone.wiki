@@ -26,3 +26,7 @@ This week I was tackling a lot of the work needed to complete the Fedora Test La
 ## 02/20/2022
 
 This week I met with Duane and Ethan on Wednesday where Duane asked me to work with Ethan on the Unix Test Lab Guide Project. I am more than happy to collaborate with Ethan on this project as it's similar to the one I was previously working on and is also going to help with setting up the infrastructure for future labs to be done on. Since Wednesday I've been doing more research into OpenBSD and how to set it up. Ethan and I have been communicating over Discord and discussing the project and any questions either of us have. I look forward to working with Ethan on this project and working through any challenges we may come across. 
+
+## 02/27/2022
+
+This week I set up the OpenBSD vms on VMWare Workstation to start working through the steps on the lab guide for OpenBSD. I also configured the Firewall with DHCP and NAT rules. I've also setup the Domain Controller/DC and networked it to be able to reach out to the internet. I'm currently working on setting up DNS and the Apache Server next. So far everything has been going as planned without any issues and is set to be completed by the end of the Sprint period. 
