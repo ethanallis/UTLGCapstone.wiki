@@ -29,4 +29,4 @@ This week I met with Duane and Ethan on Wednesday where Duane asked me to work w
 
 ## 02/27/2022
 
-This week I set up the OpenBSD vms on VMWare Workstation to start working through the steps on the lab guide for OpenBSD. I also configured the Firewall with DHCP and NAT rules. I've also setup the Domain Controller/DC and networked it to be able to reach out to the internet. I'm currently working on setting up DNS and the Apache Server next. So far everything has been going as planned without any issues and is set to be completed by the end of the Sprint period. 
+This week I set up the OpenBSD vms on VMWare Workstation to start working through the steps for the lab guide on OpenBSD. I also configured the Firewall with DHCP and NAT rules. I've also setup the Domain Controller/DC and networked it to be able to reach out to the internet. I'm currently working on setting up DNS and the Apache Server next. So far everything has been going as planned without any issues and is set to be completed by the end of the Sprint period. 
