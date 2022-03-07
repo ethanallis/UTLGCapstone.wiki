@@ -21,6 +21,10 @@ This week was more light for workload, and more focused on reorganization and ge
 
 This week I was tackling a lot of the work needed to complete the Fedora Test Lab Guide. I completed deployment of all remaining VMs to VMWare Workstation and also completed configuration of DNS and DHCP services to the Domain Controller machine. Completion of the GUI client machine & application server hosting Apache are well underway and may actually be completed ahead of time. This is no doubt due to the progress I had already made on the Fedora guide last sprint before temporarily putting it on hold for other objectives. Additionally, thanks to that significant progress I have been able to start my research on the security service I am intending to implement for next sprint called Wazuh. The client also noted that there is a student I could potentially reach out to for help regarding Wazuh. Other than the items listed, progress remains smooth on all fronts.
 
+## 03/6/2022
+
+This week was mostly tidying up the tail end of this sprint. I had done the bulk of the work last week, so this week was mostly just making sure the document looked nice, read well and was accurate. I had a slight issue with DNS that set me back a couple of hours before I was able to film the demo video, but I fixed the issue in the end. I also spent a significant amount of time looking into Wazuh a bit more, as it is likely my next step for the coming sprint. Liam and I met with Professor Eastman this week to have a check in on how things were going, and we were happy to report all is well. I also took a look at Liam's guide and was impressed that he managed to pick up and apply the format I created very well! Overall I am excited about the milestone of being halfway through this semesters completion!
+
 ***
 # Liam's Reflections
 ## 02/20/2022
