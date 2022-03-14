@@ -29,3 +29,28 @@ During Sprint Period 2 I plan to complete a Unix Test Lab Guide on OpenBSD. This
 * Configure the OpenBSD VMs to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines.
 * Complete the configuration documentation in AsciiDoc format. 
 * Research in how to setup OpenBSD to fill the roles of a Firewall, Domain Controller, Application Server, and Client machines.
+
+# Sprint #3
+
+## Ethan
+
+### Deliverable Statement:
+
+ 
+### Objectives:
+
+
+***
+
+## Liam
+
+### Deliverable Statement:
+During Sprint Period 3 I plan to add Wazzuh to OpenBSD and focus on adding the Vulnerability Detection capability. Since OpenBSD is different than other linux distros as a backup plan if adding Wazzuh doesn't work out I'll be working on 2 other linux distro lab guides instead. I'm also doing research into how to add Wazzuh to OpenBSD and configure the different capabilities Wazzuh provides. At the end of the sprint I plan to have Wazzuh added to OpenBSD and the Vulnerability Detection capability working with proper documentation on how to set this up.  
+
+### Objectives:
+* Add Wazzuh to OpenBSD
+* Add the Vulnerability Detection Capability 
+* Confirm that Wazzuh and the Vulnerability Detection Capability Works
+* Complete the configuration documentation in AsciiDoc format. 
+* Research on how to setup Wazzuh on OpenBSD.
+
