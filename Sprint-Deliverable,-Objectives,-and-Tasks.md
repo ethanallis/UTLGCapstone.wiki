@@ -36,21 +36,30 @@ During Sprint Period 2 I plan to complete a Unix Test Lab Guide on OpenBSD. This
 
 ### Deliverable Statement:
 
+For the Sprint 3 period I plan to continue research and development of the Wazuh threat detection system. Documentation, while open source and community developed, is often sparse for specific use cases. I will be adding the primary Wazuh features of file integrity, vulnerability management, configuration assessment, and alerting to the most recent Fedora guide that I developed during the last Sprint period. It should be significant easier to implement Wazuh on a Fedora based operating system as opposed to some others, so I wont be anticipating any major roadblocks. I am unsure exactly how long each step of the implementation process will take, so some features may be pushed to the final sprint period. I will also be adding a template, so future contributors can add to the project with ease.
  
 ### Objectives:
 
+* Finish research on Wazuh for Fedora
+* Add Wazuh to Fedora Test Lab Guide Network
+* Add Wazuh file integrity features
+* Add Wazuh vulnerability management features
+* Add Wazuh configuration assessment features
+* Add Wazuh alerting features
+* Document the complete configuration process of the Wazuh setup in AsciiDoc format
+* Create a Test Lab Guide template in AsciiDoc
 
 ***
 
 ## Liam
 
 ### Deliverable Statement:
-During Sprint Period 3 I plan to add Wazzuh to OpenBSD and focus on adding the Vulnerability Detection capability. Since OpenBSD is different than other linux distros as a backup plan if adding Wazzuh doesn't work out I'll be working on 2 other linux distro lab guides instead. I'm also doing research into how to add Wazzuh to OpenBSD and configure the different capabilities Wazzuh provides. At the end of the sprint I plan to have Wazzuh added to OpenBSD and the Vulnerability Detection capability working with proper documentation on how to set this up.  
+During Sprint Period 3 I plan to add Wazuh to OpenBSD and focus on adding the Vulnerability Detection capability. Since OpenBSD is different than other linux distros as a backup plan if adding Wazuh doesn't work out I'll be working on 2 other linux distro lab guides instead. I'm also doing research into how to add Wazuh to OpenBSD and configure the different capabilities Wazuh provides. At the end of the sprint I plan to have Wazuh added to OpenBSD and the Vulnerability Detection capability working with proper documentation on how to set this up.  
 
 ### Objectives:
-* Add Wazzuh to OpenBSD
+* Add Wazuh to OpenBSD
 * Add the Vulnerability Detection Capability 
-* Confirm that Wazzuh and the Vulnerability Detection Capability Works
+* Confirm that Wazuh and the Vulnerability Detection Capability Works
 * Complete the configuration documentation in AsciiDoc format. 
-* Research on how to setup Wazzuh on OpenBSD.
+* Research on how to setup Wazuh on OpenBSD.
 
