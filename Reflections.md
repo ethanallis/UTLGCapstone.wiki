@@ -25,6 +25,10 @@ This week I was tackling a lot of the work needed to complete the Fedora Test La
 
 This week was mostly tidying up the tail end of this sprint. I had done the bulk of the work last week, so this week was mostly just making sure the document looked nice, read well and was accurate. I had a slight issue with DNS that set me back a couple of hours before I was able to film the demo video, but I fixed the issue in the end. I also spent a significant amount of time looking into Wazuh a bit more, as it is likely my next step for the coming sprint. Liam and I met with Professor Eastman this week to have a check in on how things were going, and we were happy to report all is well. I also took a look at Liam's guide and was impressed that he managed to pick up and apply the format I created very well! Overall I am excited about the milestone of being halfway through this semesters completion!
 
+## 03/13/2022
+
+This week was primarily a planning phase, as Liam and I transition from completing Test Lab Guides, to working on security services for the remainder of this sprint, and probably the next one as well. Communication with Duane took a little longer than we expected for several reasons, but in the end he recommended Liam and I both pursue setting up and documenting Wazuh for the most recent guide that we completed respectively. For Liam this would be OpenBSD, which I don't envy him for, and for me it would be Fedora. Duane also mentioned that I should create a universal template in AsciiDoc format for the Test Lab Guides, so that any future collaborators can add new guides very easily. To see the specific goals for Wazuh on the Fedora system, see the project board or Sprint 3 objective page.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
