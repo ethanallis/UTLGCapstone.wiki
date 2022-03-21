@@ -43,6 +43,6 @@ This week I set up the OpenBSD vms on VMWare Workstation to start working throug
 
 This week I finished off the documentation for creating the OpenBSD 7.0 lab guide. I finished configuring the DNS and Apache server and networked the Client. I reflected this in the lab guide on how to properly set everything up for OpenBSD 7.0. As this is the end of the sprint period I've met all the goals that I've set on finishing off the OpenBSD lab guide. Next sprint will likely be on the security service for OpenBSD and Ethan and I will be meeting with Duane soon to discuss this. 
 
-## 03/6/2022
+## 03/13/2022
 
 This week not much was done since Spring Break was coming up and Ethan and I were working on figuring out the security service we're doing for this sprint. After hearing back from Duane it was decided to do Wazzuh for the security service and continue to do Wazzuh until the end of the semester. This would be for OpenBSD and demonstrating on how to add Wazzuh and use file integrity monitoring, vulnerability detection, configuration assessment, and the alerting features for each one. For this sprint I plan to look into doing Vulnerability Detection on OpenBSD but further research is needed to see if it'll work out since the BSDs are different. It was mentioned by Duane that if Wazzuh doesn't work out on OpenBSD then it's an option to do 2 other linux distro lab guides. 
