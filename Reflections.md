@@ -29,6 +29,9 @@ This week was mostly tidying up the tail end of this sprint. I had done the bulk
 
 This week was primarily a planning phase, as Liam and I transition from completing Test Lab Guides, to working on security services for the remainder of this sprint, and probably the next one as well. Communication with Duane took a little longer than we expected for several reasons, but in the end he recommended Liam and I both pursue setting up and documenting Wazuh for the most recent guide that we completed respectively. For Liam this would be OpenBSD, which I don't envy him for, and for me it would be Fedora. Duane also mentioned that I should create a universal template in AsciiDoc format for the Test Lab Guides, so that any future collaborators can add new guides very easily. To see the specific goals for Wazuh on the Fedora system, see the project board or Sprint 3 objective page.
 
+## 03/27/2022 
+This week transitioned from planning to implementation. I have completed the majority of the research on the components of Wazuh I want to implement this sprint period. Those being Alerting and File Integrity if I have time. I have rolled back my Fedora environment from some light testing I was doing using the power of snapshots. Documentation for Fedora based operating systems is certainly not as bad as I imagine there is for OpenBSD, however I still have to comb through quite a bit of documentation to get what I am looking for. I expect the majority of the legwork will be done this coming week.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
