@@ -1,6 +1,6 @@
 |  #  | Citation |
 | --- | -------- |
-|  1  | Smyth, Neil. CentOS 8 Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2020. EBSCOhost, https://learning.oreilly.com/library/view/centos-8-essentials/9781800561830/
+|  1  | Smyth, Neil. CentOS 8 Esentials. [Electronic Resource]. 1st edition, Packt Publishing, 2020. EBSCOhost, https://learning.oreilly.com/library/view/centos-8-essentials/9781800561830/
 |  2  | Resman, Mitja. CentOS High Availability. [Electronic Resource]. 1st edition, Packt Publishing, 2015. EBSCOhost, https://learning.oreilly.com/library/view/centos-high-availability/9781785282485/?ar=
 |  3  | Lucas, Michael. Absolute FreeBSD : The Complete Guide to FreeBSD, No Starch Press, Incorporated, 2007. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=3017627.
 |  4  | Borges, Alexandre, and Reshma Lodaya. Oracle Solaris 11 Advanced Administration Cookbook : Over 50 Advanced Recipes to Help You Configure and Administer Oracle Solaris Systems. Packt Publishing, 2014. EBSCOhost, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1815439
