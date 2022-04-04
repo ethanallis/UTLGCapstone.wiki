@@ -32,6 +32,10 @@ This week was primarily a planning phase, as Liam and I transition from completi
 ## 03/27/2022 
 This week transitioned from planning to implementation. I have completed the majority of the research on the components of Wazuh I want to implement this sprint period. Those being Alerting and File Integrity if I have time. I have rolled back my Fedora environment from some light testing I was doing using the power of snapshots. Documentation for Fedora based operating systems is certainly not as bad as I imagine there is for OpenBSD, however I still have to comb through quite a bit of documentation to get what I am looking for. I expect the majority of the legwork will be done this coming week.
 
+## 04/3/2022
+
+This week I was able to finish the documentation and testing for the Wazuh manager and Wazuh agents. Using templates I was also able to initialize Wazuh vulnerability detection. I had some initial problems with some of my configurations interfering with the DNS server for very silly reasons, but I managed to solve that issue in good time. After that I worked on completing a template for the Test Lab Guides so that anyone can replicate the work Liam and I are doing. The latter half of this week was occupied by Wazuh configuration, which has grown on me. I am becoming a true fan of the software and I can't wait to look at what more it can do in the coming final sprint.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
