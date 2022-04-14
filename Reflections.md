@@ -65,3 +65,7 @@ This week I started looking into how to install the Wazzuh Agents on OpenBSD. I 
 ## 04/3/2022
 
 This week I finished the documentation for setting up the Wazuh Manager on Ubuntu 20.04 and the Wazuh Agent on OpenBSD. There was a slight change of plans since the Wazuh Manager isn't supported on the BSD distros so after confirming with Duane I set it up on Ubuntu and then connected the Wazuh Agent on OpenBSD that way. While trying to find information on how to install the Wazuh Agent on OpenBSD it wasn't easy finding information on how to install it but once I found the right resources it wasn't a difficult install. Although the biggest issue was with the compiler not properly working and having to edit a file to fix this issue. There was very little information on how to fix the issue with the compiler but I luckily got help from those in Wazuh's slack channel which gave me the right steps on how to fix it.  
+
+## 04/13/2022
+
+Last week Ethan and I spoke with Duane on his expectation on what he's looking for at the end of this sprint. During this week I looked into how to setup the remaining Wazuh security services on OpenBSD and reflecting those changes on the Wazuh Manager setup on Ubuntu. So far I haven't run into any issues and going into next week I'll be implementing the remaining security services and finishing off the documentation for them. 
