@@ -1,4 +1,4 @@
-# EACapstone Wiki
+# UTLGCapstone Wiki
 ## Abstract
 
 The world of Unix based operating systems can not only be expansive, but also daunting. Users new to Unix may have trouble finding a place to start or learn. This project is designed to help those users new to Unix, and provide them with helpful guides which will help them learn the steps to configure various operating systems. There are many online tutorials and guides that cover different aspects of the learning process, and these guides seeks to consolidate them into one cohesive resource. The guides will cover configuration of network services such as DHCP and DNS, and additional security services to compliment them. Upon completion of these configuration, the user will have a solid foundation from which to expand on for future learning opportunities.
