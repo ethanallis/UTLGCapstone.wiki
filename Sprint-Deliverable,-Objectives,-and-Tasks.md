@@ -63,3 +63,16 @@ During Sprint Period 3 I plan to add Wazuh to OpenBSD and focus on adding the Vu
 * Complete the configuration documentation in AsciiDoc format. 
 * Research on how to setup Wazuh on OpenBSD.
 
+# Sprint #4
+
+## Ethan
+
+### Deliverable Statement:
+
+For the final sprint period, sprint 4, I will complete configuration of Wazuh on the Fedora test lab guide. Last sprint I completed an initial configuration documentation and this will serve as the base for the these future developments. The remaining Wazuh features of file integrity, configuration assessment, and additional alerting functionality remain to be documented. With the initial guide completed and snapshots taken, I don't anticipate any final roadblocks. All features that were pushed back to this sprint are currently in some stage of production. Duane has also notified me of some issues with a screenshot and some instruction for the Ubuntu 20.04 LTS test lab guide which need to be updated and fixed, so this will be my primary concern before moving to the features. Lastly, organization and cleanup of this GitHub page before presentation is essential.
+ 
+### Objectives:
+
+* Address issues in Ubuntu 20.04 LTS guide
+* Add configuration assessment functionality and documentation
+* Add configuration assessment functionality and documentation
