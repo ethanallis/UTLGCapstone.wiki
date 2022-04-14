@@ -78,3 +78,15 @@ For the final sprint period, sprint 4, I will complete configuration of Wazuh on
 * Add file integrity functionality and documentation
 * Add additional alerting functionality and documentation
 * Polish and prepare UTLG GitHub repository for final presentation
+
+## Liam
+
+### Deliverable Statement:
+
+During this final sprint period I plan to finish off the Wazuh documentation for OpenBSD. In the last sprint period I only setup of Wazuh initially with Vulnerability Detection but I will be finishing off the remaining security services this sprint. Besides this I'll be adding more explanations into the Wazuh Ubuntu guide where I set up the Wazuh Manager on the use of some of the services used to run Wazuh like the ELK stack. Lastly, I plan to work with Ethan on cleaning up anything in the github that needs to be and preparing for the final presentation to come.
+
+### Objectives:
+
+* Finish setting up Wazuh security services on OpenBSD
+* Add explanations on the use of the ELK stack with Wazuh on the Wazuh Manager Ubuntu guide
+* Clean up the github and prepate it for the final presentation
