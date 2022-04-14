@@ -75,4 +75,6 @@ For the final sprint period, sprint 4, I will complete configuration of Wazuh on
 
 * Address issues in Ubuntu 20.04 LTS guide
 * Add configuration assessment functionality and documentation
-* Add configuration assessment functionality and documentation
+* Add file integrity functionality and documentation
+* Add additional alerting functionality and documentation
+* Polish and prepare UTLG GitHub repository for final presentation
