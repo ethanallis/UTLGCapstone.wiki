@@ -69,3 +69,7 @@ This week I finished the documentation for setting up the Wazuh Manager on Ubunt
 ## 04/13/2022
 
 Last week Ethan and I spoke with Duane on his expectation on what he's looking for at the end of this sprint. During this week I looked into how to setup the remaining Wazuh security services on OpenBSD and reflecting those changes on the Wazuh Manager setup on Ubuntu. So far I haven't run into any issues and going into next week I'll be implementing the remaining security services and finishing off the documentation for them. 
+
+## 04/19/2022
+
+During this week I setup the remaining security services for Wazuh on OpenBSD and added the config changes to make sure they're enabled on the Wazuh Manager too so it's properly receiving the alerts. Since I've confirmed the working setup I'll be adding this into the documentation for both the OpenBSD and Ubuntu Wazuh guides. I've started adding this to the documentation and I'm still on track to finish off the sprint with everything I had planned to do during it.  
