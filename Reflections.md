@@ -40,6 +40,10 @@ This week I was able to finish the documentation and testing for the Wazuh manag
 
 The week prior to this one Liam and I mainly worked on organization and planning with the Client, Duane. We ironed out his final expectations for this final sprint and calculated what could be completed in the shortening time frame. This week up until this point I mainly have been working on re-deploying Ubuntu architecture to fix the issue with the Ubuntu 20.04 LTS guide. I have completed some of the research for the remaining Wazuh features listed on the Objective page for this sprint. The next steps are implementation.
 
+## 04/19/2022
+
+This week I finished research on the remaining features I plan to add to Wazuh and started work on all phases. All alerting features have been successfully configured to my satisfaction, and configuration assessment is progressing rapidly. After I finish work on that, the last thing I have to do is add some file integrity features in accordance with Duane's instructions. I have already re-established a working copy of the Ubuntu 20.04 LTS infrastructure and have implemented my fix for the identified problems. After I complete the rest of the mentioned steps above, likely toward the end of this week, Liam and I will look over our content on GitHub to ensure it is of great quality. I still anticipate no major roadblocks.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
