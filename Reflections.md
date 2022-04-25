@@ -77,3 +77,7 @@ Last week Ethan and I spoke with Duane on his expectation on what he's looking f
 ## 04/19/2022
 
 During this week I setup the remaining security services for Wazuh on OpenBSD and added the config changes to make sure they're enabled on the Wazuh Manager too so it's properly receiving the alerts. Since I've confirmed the working setup I'll be adding this into the documentation for both the OpenBSD and Ubuntu Wazuh guides. I've started adding this to the documentation and I'm still on track to finish off the sprint with everything I had planned to do during it.  
+
+## 04/24/2022
+
+This week I finished doing the documentation for the rest of the Wazuh Security Modules. I added Active Response and File Integrity monitoring as the rest of the other modules for Wazuh were already added by default except Vulnerability Scanning which was added last sprint. I also added explanations on the Wazuh Manager Lab Guide for Elasticsearch, Filebeat, and Kibana on what each of those services do. Overall for this sprint I completed all the objectives I planned to complete successfully.
