@@ -44,6 +44,10 @@ The week prior to this one Liam and I mainly worked on organization and planning
 
 This week I finished research on the remaining features I plan to add to Wazuh and started work on all phases. All alerting features have been successfully configured to my satisfaction, and configuration assessment is progressing rapidly. After I finish work on that, the last thing I have to do is add some file integrity features in accordance with Duane's instructions. I have already re-established a working copy of the Ubuntu 20.04 LTS infrastructure and have implemented my fix for the identified problems. After I complete the rest of the mentioned steps above, likely toward the end of this week, Liam and I will look over our content on GitHub to ensure it is of great quality. I still anticipate no major roadblocks.
 
+## 04/24/2022
+
+This week I finally finished all main objectives for the Unix Test Lab Guide capstone project. I am very very happy to have completed almost everything to perfection on these series of guides, and I am glad to have shared this experience with Liam. As planned, the majority of the work this week was implementing the remaining Wazuh features that Duane instructed us to look into. This included the vulnerability/configuration assessment, file integrity and the active response features. These were enabled and configured in the Wazuh Manager and Wazuh Agent ossec.conf files, and I created a custom rule to block SSH attacks leveraging the mentioned active response features. There were no major challenges, as all major parts were at least documented on a basic level within the official Wazuh website. I expect Liam and I will still have some minor cleanup and polish to do on the GitHub page before we present the project on Thursday, but that is minor work that can be completed very quickly.
+
 ***
 # Liam's Reflections
 ## 02/20/2022
