@@ -11,7 +11,7 @@ On the internet today there exists no shortage of helpful guides to assist in co
 
 The project is intended to create a series of documentation that details how to configure a network from scratch. It will use a consistent theme throughout the different guides in terms of design and language so it is easily repeatable. Each guide is written so that it can be used for physical networks or virtual ones, both in the context of building a real network. The guides are written in the asciidoc format for easy conversion. They are open source, so other contributors can add to the guides if they wish, pending review. This project will hopefully not only introduce more people to the many different Unix based operating systems that exist, but also help those people attain a better understanding of them too.
 
-Links and Important Pages
+### Links and Important Pages
 
 * [UTLG readme](https://github.com/ethanallis/UTLGCapstone)
 
