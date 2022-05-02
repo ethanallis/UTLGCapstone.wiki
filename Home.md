@@ -29,6 +29,14 @@ The project is intended to create a series of documentation that details how to 
 * [[Reflections]]
 * [[Sprint Deliverable, Objectives, and Tasks]]
 
+### Project Boards
+
+[Design Project One Board](https://github.com/ethanallis/UTLGCapstone/projects/3)
+[Design Project Two Board](https://github.com/ethanallis/UTLGCapstone/projects/4)
+[Implementation Project Plan Board](https://github.com/ethanallis/UTLGCapstone/projects/5)
+[Spring 2022 Sprints Board](https://github.com/ethanallis/UTLGCapstone/projects/7)
+
+
 ### Resources
 
 * [[Research Resources]]
