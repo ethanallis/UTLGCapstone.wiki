@@ -13,12 +13,12 @@ The project is intended to create a series of documentation that details how to 
 
 Links and Important Pages
 
-[UTLG readme](https://github.com/ethanallis/UTLGCapstone)
+* [UTLG readme](https://github.com/ethanallis/UTLGCapstone)
 
-[Ubuntu 20.04 LTS Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/Ubuntu%2020.04%20LTS/Ubuntu20.04LTS.adoc)
-[Rocky Linux 8 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/RockyLinux8/RockyLinux8.adoc)
-[Fedora 35 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/Fedora35/Fedora35.adoc)
-[OpenBSD 7 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/OpenBSD7/OpenBSD7.adoc)
+* [Ubuntu 20.04 LTS Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/Ubuntu%2020.04%20LTS/Ubuntu20.04LTS.adoc)
+* [Rocky Linux 8 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/RockyLinux8/RockyLinux8.adoc)
+* [Fedora 35 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/Fedora35/Fedora35.adoc)
+* [OpenBSD 7 Guide](https://github.com/ethanallis/UTLGCapstone/blob/main/OpenBSD7/OpenBSD7.adoc)
 
 ### Directories
 
