@@ -27,6 +27,7 @@ The project is intended to create a series of documentation that details how to 
 * [[Potential Topics]]
 * [[Topic Decomposition]]
 * [[Reflections]]
+* [[Sprint Deliverable, Objectives, and Tasks]]
 
 ### Resources
 
