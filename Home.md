@@ -23,6 +23,9 @@ The project is intended to create a series of documentation that details how to 
 ### Security Services
 
 * [Ubuntu 20.04 - ModSecurity & Nginx](https://github.com/ethanallis/UTLGCapstone/blob/main/Ubuntu%2020.04%20LTS/Security%20Services/ModSecurity.adoc)
+* [Rocky Linux 8 - ModSecurity & Nginx](https://github.com/ethanallis/UTLGCapstone/blob/main/RockyLinux8/Security%20Services/ModSecurity.adoc)
+* [Fedora 35 - Wazuh Manager & Agents](https://github.com/ethanallis/UTLGCapstone/blob/main/Fedora35/Security%20Services/Wazuh.adoc)
+* [Ubuntu 20.04 - Wazuh Manager](https://github.com/ethanallis/UTLGCapstone/blob/main/Ubuntu%2020.04%20LTS/Security%20Services/WazuhManager.adoc)
 
 ### Project Boards
 
